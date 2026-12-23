@@ -7,7 +7,7 @@ export default function Layout({ user, activePage, onNavigate, onLogout, childre
         { id: "projects", label: "Projects", icon: FolderKanban },
       ]
     : [
-        { id: "timesheet", label: "My Timesheet", icon: CalendarDays },
+        { id: "timesheet", label: "Timesheet management", icon: CalendarDays },
         { id: "add-time", label: "Add Time", icon: PlusCircle },
       ];
 
